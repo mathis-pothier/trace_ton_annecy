@@ -26,12 +26,20 @@
                 <img src="uploads/logo.svg" alt="Trace ton Annecy"/>
             </a>
             <div class="headerRight">
-                <a href="login.php" class="login">
-                    Connexion
-                </a>
-                <a href="register.php" class="register">
-                    Inscription
-                </a>
+                <?php if (isset($_SESSION['user_id'])): ?>
+                    <form method="POST" action="logout.php">
+                        <button type="submit" class="logout">
+                            Déconnexion
+                        </button>
+                    </form>
+                <?php else: ?>
+                    <a href="login.php" class="login">
+                        Connexion
+                    </a>
+                    <a href="register.php" class="register">
+                        Inscription
+                    </a>
+                <?php endif; ?>
             </div>
         </div>
         <div class="headerBottom">

@@ -22,7 +22,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     } else {
 
-    $stmt = $conn -> prepare("SELECT * FROM users WHERE email = :email");
+    $stmt = $conn -> prepare("SELECT id FROM users WHERE email = :email");
     $stmt -> bindParam(':email', $email);
     $stmt -> execute();
         
