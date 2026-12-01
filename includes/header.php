@@ -10,20 +10,20 @@
         <div class="headerTop">
             <div class="socialMedia">
                 <a href="#">
-                    <img src="uploads/facebook.svg" alt="Facebook"/>
+                    <img src="assets/img/facebook.svg" alt="Facebook"/>
                 </a>
                 <a href="#">
-                    <img src="uploads/tiktok.svg" alt="TikTok"/>
+                    <img src="assets/img/tiktok.svg" alt="TikTok"/>
                 </a>
                 <a href="#">
-                    <img src="uploads/instagram.svg" alt="Instagram"/>
+                    <img src="assets/img/instagram.svg" alt="Instagram"/>
                 </a>
                 <a href="#">
-                    <img src="uploads/linkedIn.svg" alt="LinkedIn"/>
+                    <img src="assets/img/linkedIn.svg" alt="LinkedIn"/>
                 </a>
             </div>
             <a href="index.php" class="logo">
-                <img src="uploads/logo.svg" alt="Trace ton Annecy"/>
+                <img src="assets/img/logo.svg" alt="Trace ton Annecy"/>
             </a>
             <div class="headerRight">
                 <?php if (isset($_SESSION['user_id'])): ?>
