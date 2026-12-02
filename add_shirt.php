@@ -52,6 +52,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     }
 };
 
+$pageCss = "add_shirt.css";
 require_once __DIR__ . '/includes/header.php';
 ?>
 

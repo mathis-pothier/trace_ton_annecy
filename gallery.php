@@ -22,7 +22,8 @@ if (empty($shirts)) {
 
 ?>
 
-<?php   
+<?php  
+$pageCss = "gallery.css"; 
 require_once __DIR__ . '/includes/header.php';
 ?>
 
