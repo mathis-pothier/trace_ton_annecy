@@ -1,0 +1,188 @@
+:root {
+    --Jaune: #F2DE79;
+    --Bleu-foncé: #033E8C;
+    --Bleu-clair: #0378A6;
+    --Vert: #034001;
+    --Blanc: #FFFFFF;
+    --Noir: #000000;
+
+    --Montserrat: 'Montserrat', sans-serif;
+    --Permanent-Marker: 'Permanent Marker', cursive;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.gallery {
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+.flash {
+    padding: 12px 24px;
+    background-color: var(--Bleu-foncé);
+    color: var(--Blanc);
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.galleryContent {
+   display: flex;
+   flex-direction: column;
+   gap: 12px; 
+}
+
+.galleryContent h1 {
+    font-family: var(--Permanent-Marker);
+    font-size: 45px;
+    font-weight: 400;
+    color: var(--Bleu-foncé);
+}
+
+.galleryContent p {
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--Noir);
+    width: 42%;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 64px 24px;
+}
+
+.shirtBtn {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.titleShirt {
+    font-family: var(--Montserrat);
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--Noir);
+}
+
+.shirt {
+    background-color: rgba(3, 62, 140, 0.08);
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.top-voted span {
+    padding: 12px 24px;
+    background-color: var(--Vert);
+    border-radius: 16px;
+    color: var(--Blanc);
+    font-family: var(--Montserrat);
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.shirtBtn button {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    display: flex;
+}
+
+.pop-up img {
+    width: 425px;
+    height: 560px;
+    object-fit: cover;
+}
+
+dialog {
+    margin: auto;
+    border: none;
+    border-radius: 16px;
+    width: 75%;
+}
+
+.dialogContent {
+    display: flex;
+    background-color: var(--Blanc);
+}
+
+.dialogImg {
+    padding: 30px;
+    background-color: rgba(3, 62, 140, 0.08);
+}
+
+.dialogImg img {
+    width: 100%;
+    height: 620px;
+    object-fit: cover;
+}
+
+.contents {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 60px 30px 30px 30px;
+    width: 50%;
+}
+
+.dialogTxt {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.closeDialogBtn {
+    display: flex;
+    justify-content: end;
+}
+
+.closeDialog {
+    padding: 15px 20px;
+    border: 1px solid var(--Bleu-foncé);
+    border-radius: 100px;
+    font-family: var(--Montserrat);
+    font-size: 20px;
+    font-weight: 600;
+    background-color: transparent;
+    color: var(--Bleu-foncé);
+    cursor: pointer;
+}
+
+.dialogTxt h2 {
+    font-family: var(--Permanent-Marker);
+    font-size: 34px;
+    font-weight: 400;
+    color: var(--Bleu-foncé);
+}
+
+.dialogTxt p {
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--Noir);
+}
+
+.dialogVote {
+    width: 100%;
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.32px;
+    color: var(--Blanc);
+    background-color: var(--Bleu-foncé);
+    padding: 20px 0px;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+}

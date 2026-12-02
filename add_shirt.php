@@ -62,31 +62,125 @@ require_once __DIR__ . '/includes/header.php';
     </p>
 <?php endif; ?>
 
-<form method="POST" action="add_shirt.php" enctype="multipart/form-data">
-
-    <div class="image">
-        <label for="image">Visuel</label>
-        <input type="file" id="image" name="image" accept=".jpg, .jpeg, .png" required>
+<section>
+    <div class="section">
+        <div class="participation">
+            <div class="participationTitle">
+                <h1>
+                    Les modalités de participation
+                </h1>
+                <p>
+                    Proposez votre design pour le maillot Trace Ton Annecy et tentez de le voir prendre vie sur notre stand.
+                </p>
+            </div>
+            <div class="conditionsGrid">
+                <div class="condition">
+                    <h3>
+                        Participation à 5 €
+                    </h3>
+                    <p>
+                        Cette participation te permettra d’accéder à notre jeux concours avec une récompense à la clée. 
+                    </p>
+                </div>
+                <div class="condition">
+                    <h3>
+                        Une opération Haut-Savoyarde
+                    </h3>
+                    <p>
+                        Le concours est ouvert à tous, que vous soyez de Haute-Savoie ou de passage dans la région !
+                    </p>
+                </div>
+                <div class="condition">
+                    <h3>
+                        Droits d'auteur
+                    </h3>
+                    <p>
+                        La signature d'une cession de droits est requise pour afficher le maillot.
+                    </p>
+                </div>
+                <div class="condition">
+                    <h3>
+                        Publication du visuel
+                    </h3>
+                    <p>
+                        Votre création pourra être mise en avant après validation des droits.
+                    </p>
+                </div>
+            </div>
+            <div class="conditionAlone">
+                    <h3>
+                        Notre charte à signer pour la participation
+                    </h3>
+                </div>
+            <div class="reference">
+                <div class="backgroundImg">
+                    <img src="assets/img/maillot_reference_blanc.png" alt="Maillot blanc de référence">
+                </div>
+                <div class="referenceContent">
+                    <h2>
+                        Visuel de référence
+                    </h2>
+                    <p>
+                        Sélectionnez et téléchargez
+                    </p>
+                    <div class="referenceButtons">
+                        <div class="formats">
+                            <button class="active">
+                                PNG
+                            </button>
+                            <button>
+                                JPEG
+                            </button>
+                            <button>
+                                PDF
+                            </button>
+                            <button>
+                                AI
+                            </button>
+                        </div>
+                        <button class="download">
+                            Télécharger ↓
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="form">
+            <div class="formTitle">
+                <h2>
+                    Formulaire de participation
+                </h2>
+                <p>
+                    C'est ici que l'aventure commence...
+                </p>
+            </div>
+            <form method="POST" action="add_shirt.php" enctype="multipart/form-data">
+                <div class="image">
+                    <label for="image">Visuel</label>
+                    <div class="imageFile">
+                        <span></span>
+                        <h3>
+                            Importer une image
+                        </h3>
+                        <p>
+                            PNG, JPEG - 5 Mo max
+                        </p>
+                        <input type="file" id="image" name="image" accept=".jpg, .jpeg, .png" required>
+                    </div>
+                </div>
+                <div class="title">
+                    <label for="title">Nom du t-shirt</label>
+                    <input placeholder="20 caractères max" type="text" id="title" name="title" maxlength="20" required>
+                </div>
+                <div class="description">
+                    <label for="description">Description </label>
+                    <textarea placeholder="150 caractères max" id="description" name="description" maxlength="150" required></textarea>
+                </div>
+                <button class="submit" type="submit">Ajouter le t-shirt</button>
+            </form>
+        </div>
     </div>
-
-    <div class="title">
-        <label for="title">Nom du t-shirt</label>
-        <input type="text" id="title" name="title" maxlength="20" required>
-    </div>
-
-    <div class="description">
-        <label for="description">Description </label>
-        <textarea id="description" name="description" maxlength="150" required></textarea>
-    </div>
-
-    <button type="submit">Ajouter le t-shirt</button>
-
-</form>
-
-
-
-
-
+</section>
 
 <?php
 require_once __DIR__ . '/includes/footer.php';

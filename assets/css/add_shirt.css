@@ -1,0 +1,318 @@
+:root {
+    --Jaune: #F2DE79;
+    --Bleu-foncé: #033E8C;
+    --Bleu-clair: #0378A6;
+    --Vert: #034001;
+    --Blanc: #FFFFFF;
+    --Noir: #000000;
+
+    --Montserrat: 'Montserrat', sans-serif;
+    --Permanent-Marker: 'Permanent Marker', cursive;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.error {
+    padding: 12px 24px;
+    background-color: var(--Bleu-foncé);
+    color: var(--Blanc);
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+section {
+    padding: 80px;
+}
+
+.section {
+    background: linear-gradient(rgba(0, 0, 0, 0.3)), url("../img/fond_participation.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    gap: 80px;
+    padding: 72px;
+    border-radius: 16px;
+}
+
+.participation {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 52%;
+}
+
+.participationTitle {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.participationTitle h1 {
+    font-family: var(--Permanent-Marker);
+    font-size: 60px;
+    font-weight: 400;
+    color: var(--Jaune);
+}
+
+.participationTitle p {
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--Blanc);
+    width: 75%;
+}
+
+.conditionsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 48px;
+}
+
+.condition {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.condition h3 {
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 700;
+    font-style: italic;
+    color: var(--Blanc);
+}
+
+.condition p {
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--Blanc);
+}
+
+.conditionAlone {
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--Blanc);
+}
+
+.reference {
+    padding: 24px;
+    display: flex;
+    gap: 28px;
+    background-color: rgba(0, 0, 0, 0.22);
+    border-radius: 16px;
+}
+
+.backgroundImg {
+    background-color: rgba(255, 255, 255, 0.16);
+    padding: 8px;
+    border-radius: 16px;
+}
+
+.reference img {
+    width: 134px;
+    height: 134px;
+    object-fit: contain;
+}
+
+.referenceContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+}
+
+.referenceContent h2 {
+    font-family: var(--Montserrat);
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--Blanc);
+}
+
+.referenceContent p {
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--Blanc);
+}
+
+.referenceButtons {
+    display: flex;
+    gap: 30px;
+}
+
+.formats {
+    display: flex;
+    gap: 10px;
+}
+
+.formats .active {
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.32px;
+    background-color: var(--Jaune);
+    border: none;
+    color: var(--Bleu-foncé);
+    padding: 8px 16px;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.formats button {
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.32px;
+    background-color: transparent;
+    border: 1px solid var(--Jaune);
+    color: var(--Jaune);
+    padding: 8px 16px;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.download {
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.32px;
+    background-color: var(--Jaune);
+    border: none;
+    color: var(--Bleu-foncé);
+    padding: 8px 16px;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.form {
+    width: 48%;
+    padding: 48px 40px 40px 40px;
+    background-color: var(--Blanc);
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.formTitle {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formTitle h2 {
+    font-family: var(--Permanent-Marker);
+    font-size: 34px;
+    font-weight: 400;
+    color: var(--Bleu-foncé);
+}
+
+.formTitle p {
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--Noir);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.image, .title, .description {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    font-family: var(--Montserrat);
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--Noir);
+}
+
+.imageFile {
+    background-color: rgba(3, 62, 140, 0.08);
+    border: 1px dashed rgba(3, 62, 140, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+    border-radius: 16px;
+    padding: 40px 0px;
+}
+
+.imageFile span {
+    background-color: rgba(3, 62, 140, 0.08);
+    border-radius: 100%;
+    padding: 20px 20px;
+}
+
+.imageFile h3 {
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--Noir);
+}
+
+.imageFile p {
+    font-family: var(--Montserrat);
+    font-size: 12px;
+    font-weight: 400;
+    color: rgba(26, 26, 26, 0.70);
+}
+
+#image {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.imageFile input[type="file"]::file-selector-button {
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.32px;
+    color: var(--Bleu-foncé);
+    background-color: transparent;
+    border: 1.5px solid var(--Bleu-foncé);
+    border-radius: 16px;
+    padding: 14px 28px;
+    cursor: pointer;
+}
+
+.title input {
+    padding: 12px 16px; 
+    border-radius: 8px;
+    border: 1px solid rgba(3, 62, 140, 0.15);
+}
+
+.description textarea {
+    padding: 12px 16px; 
+    border-radius: 8px;
+    border: 1px solid rgba(3, 62, 140, 0.15);
+    height: 124px;
+}
+
+.submit {
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.32px;
+    color: var(--Blanc);
+    background-color: var(--Bleu-foncé);
+    border-radius: 8px;
+    border: none;
+    padding: 14px 0px;
+    cursor: pointer;
+} 

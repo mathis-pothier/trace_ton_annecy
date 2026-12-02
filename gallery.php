@@ -27,60 +27,86 @@ $pageCss = "gallery.css";
 require_once __DIR__ . '/includes/header.php';
 ?>
 
-<?php if (!empty($flashMessage)) : ?>
-    <p class="flash">
-        <?php echo htmlspecialchars($flashMessage); ?>
-    </p>
-<?php endif; ?>
+<div class="gallery">
+    <?php if (!empty($flashMessage)) : ?>
+        <p class="flash">
+            <?php echo htmlspecialchars($flashMessage); ?>
+        </p>
+    <?php endif; ?>
 
-<?php if ($shirts == [] ) : ?>
+    <section class="galleryContent">
+        <h1>
+            Découvrez toute notre callection de maillot
+        </h1>
+        <p>
+            Découvre tous les maillots de vélo imaginés pour TRACE TON ANNECY. Des designs uniques, des inspirations locales et une multitude de styles. Parcours les créations et vote pour ton coup de cœur ! 
+        </p>
+    </section>
 
-        <p>Aucun t-shirt n'a été ajouté pour le moment.</p>
+    <?php if ($shirts == [] ) : ?>
 
-<?php else : ?>
+        <p>
+            Aucun t-shirt n'a été ajouté pour le moment
+        </p>
 
-    <?php foreach ($shirts as $shirt) : ?>    
-        <div class="shirt">
-            <?php if ((int) $shirt['vote_count'] === $maxVotes && $maxVotes > 0) : ?>
-                <div class="top-voted">
-                    <span>Le plus populaire</span>
+    <?php else : ?>
+        <div class="content">
+            <?php foreach ($shirts as $shirt) : ?>
+                <div class="shirtBtn">  
+                    <div class="shirt">
+                        <?php if ((int) $shirt['vote_count'] === $maxVotes && $maxVotes > 0) : ?>
+                            <div class="top-voted">
+                                <span>
+                                    Le plus populaire
+                                </span>
+                            </div>
+                        <?php endif; ?>
+                        <button type="button" class="pop-up" data-dialog="dialog-<?php echo $shirt['id']; ?>">
+                            <img src="uploads/<?php echo $shirt['image_path']; ?>" alt="<?php echo htmlspecialchars($shirt['title']); ?>">
+                        </button>
+                    </div>
+                    <button class="titleShirt">
+                        <h2>
+                            <?php echo htmlspecialchars($shirt['title']); ?>
+                        </h2>
+                    </button>
                 </div>
-            <?php endif; ?>
-            <button type="button" class="pop-up" data-dialog="dialog-<?php echo $shirt['id']; ?>">
-                <img src="uploads/<?php echo $shirt['image_path']; ?>" alt="<?php echo htmlspecialchars($shirt['title']); ?>">
-            </button>
-            <h2>
-                <?php echo htmlspecialchars($shirt['title']); ?>
-            </h2>
+                    <dialog id="dialog-<?php echo $shirt['id']; ?>">
+                        <div class="dialogContent">
+                            <div class="dialogImg">
+                                <img src="uploads/<?php echo $shirt['image_path']; ?>" alt="<?php echo htmlspecialchars($shirt['title']); ?>">
+                            </div>
+                            <div class="contents">
+                                <div class="dialogTxt">
+                                    <form method="dialog">
+                                        <div class="closeDialogBtn">
+                                            <button type="submit" class="closeDialog">
+                                                X
+                                            </button>
+                                        </div>
+                                    </form>
+                                    <h2>
+                                        <?php echo htmlspecialchars($shirt['title']); ?>
+                                    </h2>
+                                    <p>
+                                        <?php echo htmlspecialchars($shirt['description']); ?>
+                                    </p>
+                                </div>
+                                <div class="buttonsDialog">
+                                    <form method="POST" action="vote.php">
+                                        <input type="hidden" name="shirt_id" value="<?php echo $shirt['id']; ?>">
+                                        <button type="submit" class="dialogVote">
+                                            Voter pour ce maillot
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </dialog>
+            <?php endforeach; ?>
         </div>
-
-        <dialog id="dialog-<?php echo $shirt['id']; ?>">
-            <div class="dialog-content">
-                <img src="uploads/<?php echo $shirt['image_path']; ?>" alt="<?php echo htmlspecialchars($shirt['title']); ?>">
-                <h2>
-                    <?php echo htmlspecialchars($shirt['title']); ?>
-                </h2>
-                <p>
-                    <?php echo htmlspecialchars($shirt['description']); ?>
-                </p>
-                <form method="POST" action="vote.php">
-                    <input type="hidden" name="shirt_id" value="<?php echo $shirt['id']; ?>">
-                    <button type="submit">
-                        Voter pour ce maillot
-                    </button>
-                </form>
-                <form method="dialog">
-                    <button type="submit" class="close-dialog">
-                        Fermer
-                    </button>
-                </form>
-            </div>
-        </dialog>
-
-    <?php endforeach; ?>
-
-<?php endif; ?>
-    
+    <?php endif; ?>
+</div>
 
 <script src="assets/js/gallery.js"></script>
 <?php
