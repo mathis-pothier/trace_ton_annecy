@@ -179,6 +179,12 @@ section {
     cursor: pointer;
 }
 
+.formats button:hover {
+    background-color: var(--Jaune);
+    color: var(--Bleu-foncé);
+    transition: ease 0.5s;
+}
+
 .download {
     font-family: var(--Montserrat);
     font-size: 16px;
@@ -190,6 +196,13 @@ section {
     padding: 8px 16px;
     border-radius: 100px;
     cursor: pointer;
+}
+
+.download:hover {
+    background-color: transparent;
+    color: var(--Jaune);
+    border: 1px solid var(--Jaune);
+    transition: ease 0.5s;
 }
 
 .form {
@@ -316,3 +329,145 @@ label {
     padding: 14px 0px;
     cursor: pointer;
 } 
+
+.submit:hover {
+    background-color: var(--Jaune);
+    color: var(--Bleu-foncé);
+    transition: ease 0.5s;
+}
+
+@media screen and (max-width: 1024px) {
+    .section {
+        flex-direction: column;
+        align-items: center;
+        padding: 56px 40px;
+    }
+
+    .participation {
+        width: 100%;
+        gap: 48px;
+    }
+
+    .participationTitle h1 {
+        font-size: 45px;
+        width: 75%;
+    }
+
+    .backgroundImg {
+        display: flex;
+        align-items: center;
+    }
+
+    .referenceContent h2 {
+        font-size: 20px;
+    }
+
+    .referenceButtons {
+        gap: 10px;
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .download {
+        padding: 10px 22px;
+    }
+
+    .form {
+        width: 100%;
+    }
+
+    .formTitle h2 {
+        font-size: 26px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    section {
+        padding: 0px;
+    }
+
+    .section {
+        padding: 40px 20px;
+        border-radius: 0px;
+    }
+
+    .participation {
+        gap: 40px;
+    }
+
+    .participationTitle h1 {
+        font-size: 32px;
+    }
+
+    .participationTitle p {
+        font-size: 14px;
+        width: 100%;
+    }
+
+    .conditionsGrid {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 40;
+    }
+
+    .condition h3 {
+        font-size: 14px;
+    }
+
+    .condition p {
+        font-size: 14px;
+    }
+
+    .conditionAlone {
+        font-size: 14px;
+    }
+
+    .reference {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .referenceContent h2 {
+        font-size: 18px;
+    }
+
+    .referenceContent p {
+        font-size: 14px;
+    }
+
+    .formats .active {
+        font-size: 14px;
+    }
+
+    .formats button {
+        font-size: 14px;
+    }
+
+    .download {
+        font-size: 14px;
+    }
+
+    .form {
+        padding: 32px 20px;
+    }
+
+    .formTitle h2 {
+        font-size: 22px;
+    }
+
+    .formTitle p {
+        font-size: 14px;
+    }
+
+    .imageFile h3 {
+        font-size: 14px;
+    }
+
+    .imageFile input[type="file"]::file-selector-button {
+        font-size: 14px;
+    }
+
+    .submit {
+        font-size: 14px;
+    }
+}

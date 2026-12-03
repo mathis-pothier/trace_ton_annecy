@@ -181,7 +181,7 @@ require_once __DIR__ . '/includes/header.php';
         </div>
     </div>
 </section>
-
+<script src="assets/js/burger.js"></script>
 <?php
 require_once __DIR__ . '/includes/footer.php';
 ?>

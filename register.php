@@ -45,39 +45,62 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 
+$pageCss = "register.css";
 require_once __DIR__ . '/includes/header.php';
 ?>
-
-<form method="POST">
-
-    <div class="email">
-        <label for="email">Email :</label>
-        <input type="email" id="email" name="email" required>
-    </div>    
-
-    <div class="password">
-        <label for="password">Mot de passe :</label>
-        <input type="password" id="password" name="password" required>
+<section>
+    <div class="section">
+        <div class="buttons">
+            <a class="login" href="login.php">
+                Connexion
+            </a>
+            <a class="register" href="register.php">
+                Inscription
+            </a>
+        </div>
+        <h1>
+            Inscrivez-vous
+        </h1>
+        <form method="POST">
+            <div class="email">
+                <label for="email">
+                    Email
+                </label>
+                <input placeholder="exemple@exemple.com" type="email" id="email" name="email" required>
+            </div>    
+            <div class="password">
+                <label for="password">
+                    Mot de passe
+                </label>
+                <input placeholder="••••••••" type="password" id="password" name="password" required>
+            </div>
+            <div class="checkbox">
+                <input type="checkbox" id="checkbox" name="checkbox" required>
+                <label for="checkbox">
+                    J’accepte que mon Email soit récupéré à des fins de connexion
+                </label> 
+            </div>
+            <div class="checkbox">
+                <input type="checkbox" id="checkbox" name="checkbox">
+                <label for="checkbox">
+                    J’accepte de recevoir les actualités d’Altia
+                </label> 
+            </div>
+            <button class="buttonForm" type="submit">
+                Inscription
+            </button>
+            <?php if (!empty($message)) : ?>
+                <p class="error"><?php echo htmlspecialchars($message); ?></p>
+            <?php endif; ?>
+        </form>
+        <div class="confidentiality">
+            <a href="#">
+                En savoir plus sur notre politique de confidentialité
+            </a>
+        </div>
     </div>
-
-    <div class="checkbox">
-        <label for="checkbox">J'accepte la politique de confidentialité</label>
-        <input type="checkbox" id="checkbox" name="checkbox" required>
-    </div>
-
-    <button type="submit">S'inscrire</button>
-
-    <?php if (!empty($message)) : ?>
-        <p class="error"><?php echo htmlspecialchars($message); ?></p>
-    <?php endif; ?>
-
-
-</form>
-
-
-
-
-
+</section>
+<script src="assets/js/burger.js"></script>
 <?php
 require_once __DIR__ . '/includes/footer.php';
 ?>

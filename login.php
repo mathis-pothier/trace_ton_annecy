@@ -34,34 +34,49 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }   
 }
 
+$pageCss = "login.css";
 require_once __DIR__ . '/includes/header.php';
 ?>
 
-<form method="POST">
+<section>
+    <div class="section">
+        <div class="buttons">
+            <a class="login" href="login.php">
+                Connexion
+            </a>
+            <a class="register" href="register.php">
+                Inscription
+            </a>
+        </div>
+        <h1>
+            Connectez-vous à votre compte
+        </h1>
+        <form method="POST">
+            <div class="email">
+                <label for="email">Email</label>
+                <input placeholder="exemple@exemple.com" type="email" id="email" name="email" required>
+            </div>    
+            <div class="password">
+                <label for="password">Mot de passe</label>
+                <input placeholder="••••••••" type="password" id="password" name="password" required>
+            </div>
 
-    <div class="email">
-        <label for="email">Email :</label>
-        <input type="email" id="email" name="email" required>
-    </div>    
+            <button class="buttonForm" type="submit">
+                Connexion
+            </button>
 
-    <div class="password">
-        <label for="password">Mot de passe :</label>
-        <input type="password" id="password" name="password" required>
+            <?php if (!empty($message)) : ?>
+                <p class="error"><?php echo htmlspecialchars($message); ?></p>
+            <?php endif; ?>
+        </form>
+        <div class="resetPassword">
+            <a href="#">
+                Mot de passe oublié ?
+            </a>
+        </div>
     </div>
-
-    <button type="submit">Se connecter</button>
-
-    <?php if (!empty($message)) : ?>
-        <p class="error"><?php echo htmlspecialchars($message); ?></p>
-    <?php endif; ?>
-
-
-</form>
-
-
-
-
-
+</section>
+<script src="assets/js/burger.js"></script>
 <?php
 require_once __DIR__ . '/includes/footer.php';
 ?>

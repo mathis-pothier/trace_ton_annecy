@@ -18,7 +18,7 @@
 
 .hero {
     display: flex;
-    height: 600px;
+    height: auto;
 }
 
 .participate {
@@ -70,6 +70,12 @@
     padding: 12px 24px;
     color: var(--Bleu-foncé);
     text-decoration: none;
+}
+
+.participate a:hover {
+    background-color: var(--Bleu-foncé);
+    color: var(--Jaune);
+    transition: ease 0.5s;
 }
 
 .vote {
@@ -166,7 +172,6 @@
     flex-direction: row;
     gap: 24px;
 }
-
 
 .podium {
     display: flex;
@@ -276,6 +281,13 @@
     letter-spacing: 0.32px;
     border: none;
     cursor: pointer;
+    text-decoration: none;
+}
+
+.presentationContent a:hover{
+    background-color: var(--Jaune);
+    color: var(--Bleu-foncé);
+    transition: ease 0.5s;
 }
 
 .imagine {
@@ -387,6 +399,11 @@
     cursor: pointer;
 }
 
+.imagineImg a:hover {
+    transition: ease 0.5s;
+    color: var(--Jaune);
+}
+
 .depose {
     position: sticky;
     top: 0;
@@ -420,6 +437,11 @@
     text-underline-offset: 6px;
     color: var(--Blanc);
     cursor: pointer;
+}
+
+.deposeImg a:hover {
+    transition: ease 0.5s;
+    color: var(--Jaune);
 }
 
 .deposeContent {
@@ -562,6 +584,11 @@
     cursor: pointer;
 }
 
+.voterImg a:hover {
+    transition: ease 0.5s;
+    color: var(--Jaune);
+}
+
 .cta {
     background-image: url("../img/etape.png");
     background-size: contain;
@@ -606,4 +633,452 @@
     color: var(--Blanc);
     cursor: pointer;;
     text-decoration: none;
+}
+
+.ctaContent a:hover {
+    transition: ease 0.5s;
+    background-color: var(--Jaune);
+    color: var(--Bleu-foncé);
+}
+
+@media screen and (max-width: 1024px) {
+    .hero {
+        height: auto;
+    }
+
+    .participate {
+        padding: 48px 40px;
+    }
+
+    .participate h1 {
+        font-size: 45px;
+        width: 90%;
+    }
+
+    .participate p {
+        width: 100%;
+    }
+
+    .participate hr, .vote hr {
+        width: 30%;
+    }
+
+    .participate a {
+        padding: 12px 17px;
+    }
+
+    .vote {
+        height: auto;
+        padding: 48px 40px;
+    }
+
+    .vote h2 {
+        font-size: 45px;
+        width: 70%;
+    }
+
+    .vote p {
+        width: 100%;
+    }
+
+    .countdown {
+        gap: 30px;
+    }
+
+    #days, #hours, #minutes, #seconds {
+        font-size: 16px;
+    }
+
+    .time p {
+        font-size: 16px;
+    }
+
+    .top {
+        padding: 64px 40px 40px 40px;
+    }
+
+    .topContent h2 {
+        font-size: 34px;
+    }
+
+    .topShirts {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .top-place-2 {
+        margin-top: 40px;
+    }
+
+    .top-place-3 {
+        margin-top: 80px;
+    }
+
+    .podium-item {
+        width: 240px; 
+        height: 170px; 
+    }
+
+    .podium-item img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .podium h3 {
+        font-size: 34px;
+    }
+
+    .presentation {
+        padding: 80px 40px;
+        gap: 40px;
+    }
+
+    .titleImg h2 {
+        font-size: 60px;
+        width: 60%;
+    }
+
+    .titleImg img {
+        width: 280px;
+        height: 352px;
+    }
+
+    .presentationContent {
+        flex-direction: column;
+        align-items: start;
+        gap: 32px;
+    }
+
+    .presentationTexts {
+        justify-content: space-between;
+    }
+
+    .presentationContent a {
+        padding: 14px 28px;
+    }
+
+    .imagine, .depose, .voter {
+        flex-direction: column;
+        padding: 64px 40px;
+        gap: 32px;
+        position: relative;
+    }
+
+    .depose {
+        flex-direction: column-reverse;
+    } 
+
+    .imagineContent, .deposeContent, .voterContent {
+        gap: 40px;
+    }
+
+    .imagine .content span,.depose .content span, .voter .content span {
+        text-align: left;
+    }
+
+    .imagineContent h2, .imagineContent h3, .deposeContent h2, .deposeContent h3, .voterContent h2, .voterContent h3 {
+        font-size: 60px;
+        text-align: left;
+        width: 100%;
+    }
+
+    .imagineContent p, .deposeContent p, .voterContent p {
+        font-size: 16px;
+        text-align: left;
+        width: 100%;
+    }
+
+    .imagine dl div, .depose dl div, .voter dl div {
+        width: 100%;
+    }
+
+    .imagine dt {
+        font-size: 11px;
+    }
+
+    .imagine dd {
+        font-size: 14px;
+    }
+
+    .box {
+        width: 100%;
+        height: 566px;
+    }
+
+    .box img {
+        width: 100%;
+        height: 566px;
+        object-fit: contain;
+    }
+
+    .imagine a, .deposeImg a, .voterImg a {
+        font-size: 12px;
+    }
+
+    .depose div, .voter div {
+        width: 100%;
+    }
+
+    .depose div img, .voter div img {
+        width: 100%;
+        height: 566px;
+        object-fit: cover;
+    }
+
+    .cta {
+        padding: 40px 100px;
+        height: auto;
+        background-image: url("");
+    }
+
+    .ctaContent h2 {
+        font-size: 45px;
+        text-align: center;
+    }
+
+    .ctaContent a {
+        padding: 12px 26px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .participate {
+        padding: 56px 20px;
+        width: 100%;
+    }
+
+    .participate h1 {
+        font-size: 32px;
+        width: 90%;
+    }
+
+    .participate p {
+        font-size: 14px;
+        width: 90%;
+    }
+
+    .participate hr, .vote hr {
+        width: 37%;
+    }
+
+    .participate a {
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+
+    .vote {
+        padding: 56px 20px;
+        width: 100%;
+    }
+
+    .vote h2 {
+        font-size: 32px;
+        width: 90%;
+    }
+
+    .vote p {
+        font-size: 14px;
+        width: 90%;
+    }
+
+    .countdown {
+        gap: 25px;
+    }
+
+    #days, #hours, #minutes, #seconds {
+        font-size: 14px;
+    }
+
+    .time p {
+        font-size: 14px;
+    }
+
+    .top {
+        padding: 48px 20px;
+        height: auto;
+    }
+
+    .topContent span {
+        font-size: 14px;
+    }
+
+    .topContent h2 {
+       font-size: 26px;
+    }
+
+    .top-place-2, .top-place-3 {
+        margin-top: 0px;
+    }
+
+    .topShirts {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .top-place-1 {
+        order: 1;
+    }
+
+    .top-place-2 {
+        order: 2;
+    }
+
+    .top-place-3 {
+        order: 3;
+    }
+
+    .podium-item {
+        width: 100%;
+        height: 247px;
+    }
+
+    .podium-item img {
+        width: 100%;
+        height: 100%;  
+    }
+
+    .podium h3 {
+        font-size: 26px;
+    }
+
+    .presentation {
+        padding: 56px 20px;
+        gap: 32px;
+    }
+
+    .titleImg {
+        flex-direction: column;
+        align-items: start;
+        gap: 32px;
+    }
+
+    .titleImg h2 {
+        font-size: 40px;
+        width: 100%;
+    }
+
+    .titleImg img {
+        width: 100%;
+        height: 300px;
+    }
+
+    .presentationContent {
+        flex-direction: column;
+        align-items: start;
+        gap: 32px;
+    }
+
+    .presentationTexts {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .presentationTexts p {
+        font-size: 14px;
+        width: 100%;
+    }
+
+    .presentationContent a {
+        font-size: 14px;
+        padding: 12px 24px;
+    }
+
+    .imagine, .depose, .voter {
+        flex-direction: column;
+        padding: 48px 20px;
+        gap: 32px;
+        position: relative;
+    }
+
+    .depose {
+        flex-direction: column-reverse;
+    } 
+
+    .imagineContent, .deposeContent, .voterContent {
+        gap: 40px;
+    }
+
+    .imagine .content span,.depose .content span, .voter .content span {
+        text-align: left;
+    }
+
+    .imagineContent h2, .imagineContent h3, .deposeContent h2, .deposeContent h3, .voterContent h2, .voterContent h3 {
+        font-size: 40px;
+        text-align: left;
+    }
+
+    .imagineContent p, .deposeContent p, .voterContent p {
+        font-size: 14px;
+        text-align: left;
+        width: 100%;
+    }
+
+    .imagine dl div, .depose dl div, .voter dl div {
+        flex-direction: column;
+        gap: 4px;
+        padding: 14px 0px;
+        width: 100%;
+    }
+
+    .imagine dt {
+        font-size: 11px;
+    }
+
+    .imagine dd {
+        font-size: 14px;
+    }
+
+    .box {
+        width: 100%;
+        height: 350px;
+    }
+
+    .box img {
+        width: 100%;
+        height: 350px;
+    }
+
+    .imagine a, .deposeImg a, .voterImg a {
+        font-size: 12px;
+    }
+
+    .depose div, .voter div {
+        width: 100%;
+    }
+
+    .depose div img, .voter div img {
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+    }
+    .cta {
+        background-image: url("");
+        height: auto;
+        padding: 48px 20px;
+    }
+
+    .ctaContent {
+        gap: 16px;
+    }
+
+    .ctaContent h2 {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .ctaContent p {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .ctaContent a {
+        font-size: 14px;
+        padding: 10px 22px;
+    }
 }

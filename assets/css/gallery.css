@@ -159,6 +159,12 @@ dialog {
     cursor: pointer;
 }
 
+.closeDialog:hover {
+    border-color: var(--Vert);
+    color: var(--Vert);
+    transition: ease 0.5s;
+}
+
 .dialogTxt h2 {
     font-family: var(--Permanent-Marker);
     font-size: 34px;
@@ -185,4 +191,137 @@ dialog {
     border: none;
     border-radius: 100px;
     cursor: pointer;
+}
+
+.dialogVote:hover {
+    background-color: var(--Jaune);
+    color: var(--Bleu-foncé);
+    transition: ease 0.5s;
+}
+
+@media screen and (max-width: 1024px) {
+    .gallery {
+        padding: 80px 40px;
+    }
+
+    .galleryContent h1 {
+        font-size: 34px;
+        width: 100%;
+    }    
+
+    .galleryContent p {
+        width: 100%;
+    }
+
+    .content {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 16px;
+    }
+
+    .top-voted span {
+        padding: 10px 15px;
+    }
+
+    .pop-up img {
+        width: 100%;
+        height: 400px;
+    }
+
+    .titleShirt {
+        font-size: 16px;
+    }
+
+    .dialogContent {
+        flex-direction: column;
+    }
+
+    .dialogImg img {
+        width: 100%;
+        height: 500px;
+        object-fit: contain;
+    }
+
+    .contents {
+        width: 100%;
+        gap: 32px;
+    }
+
+    .dialogTxt {
+        gap: 20px;
+    }
+
+    .closeDialog {
+        font-size: 18px;
+    }
+
+    .dialogTxt h2 {
+        font-size: 26px;
+    }
+
+    .dialogVote {
+        padding: 16px 0px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .gallery {
+        padding: 48px 40px;
+    }
+
+    .galleryContent h1 {
+        font-size: 26px;
+        width: 100%;
+    }
+
+    .galleryContent p {
+        font-size: 14px;
+        width: 100%;
+    }
+
+    .content {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 40px;
+    }
+
+    .top-voted span {
+        padding: 8px 16px;
+    }
+
+    .pop-up img {
+        width: 100%;
+        height: 247px;
+    }
+
+    .titleShirt {
+        font-size: 14px;
+    }
+
+    .dialogImg img {
+        width: 100%;
+        height: 247px;
+        object-fit: contain;
+    }
+
+    .contents {
+        gap: 28px;
+    }
+
+    .closeDialog {
+        font-size: 16px;
+        padding: 10px 15px;
+    }
+
+    .dialogTxt h2 {
+        font-size: 22px;
+    }
+
+    .dialogTxt p {
+        font-size: 14px;
+    }
+
+    .dialogVote {
+        padding: 14px 0px;
+    }
 }

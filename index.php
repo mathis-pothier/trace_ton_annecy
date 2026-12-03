@@ -316,6 +316,7 @@ require_once __DIR__ . '/includes/header.php';
     </div>    
 </section>
 
+<script src="assets/js/burger.js"></script>
 <script src="assets/js/script.js"></script>
 <?php
     require_once __DIR__ . '/includes/footer.php';

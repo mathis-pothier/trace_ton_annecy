@@ -107,7 +107,7 @@ require_once __DIR__ . '/includes/header.php';
         </div>
     <?php endif; ?>
 </div>
-
+<script src="assets/js/burger.js"></script>
 <script src="assets/js/gallery.js"></script>
 <?php
 require_once __DIR__ . '/includes/footer.php';

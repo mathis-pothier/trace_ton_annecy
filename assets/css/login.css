@@ -1,0 +1,182 @@
+:root {
+    --Jaune: #F2DE79;
+    --Bleu-foncé: #033E8C;
+    --Bleu-clair: #0378A6;
+    --Vert: #034001;
+    --Blanc: #FFFFFF;
+    --Noir: #000000;
+
+    --Montserrat: 'Montserrat', sans-serif;
+    --Permanent-Marker: 'Permanent Marker', cursive;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+section {
+    padding: 120px 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section {
+    padding: 56px;
+    border: 1px solid rgba(3, 62, 140, 0.25);
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.buttons {
+    padding: 4px;
+    background-color: rgba(3, 62, 140, 0.12);
+    border-radius: 10px;
+    display: flex;
+    gap: 4px;
+}
+
+.buttons .login {
+   background-color: var(--Bleu-foncé);
+    padding: 10px 0px;
+    text-align: center;
+    width: 50%;
+    border-radius: 6px;
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.32px;
+    color: var(--Blanc);
+    border: none;
+    text-decoration: none; 
+}
+
+.buttons .register {
+    background-color: transparent;
+    padding: 10px 0px;
+    text-align: center;
+    width: 50%;
+    border-radius: 6px;
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.32px;
+    color: var(--Bleu-foncé);
+    border: none;
+    text-decoration: none;
+}
+
+h1 {
+    font-family: var(--Montserrat);
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--Bleu-foncé);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.email, .password {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    font-family: var(--Montserrat);
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--Bleu-foncé);
+}
+
+input {
+    padding: 12px 16px;
+    border: 1px solid rgba(3, 62, 140, 0.25);
+    border-radius: 8px;
+    color: var(--Bleu-foncé);
+}
+
+input::placeholder {
+    font-family: var(--Montserrat);
+    font-size: 12px;
+    color: var(--Bleu-foncé);
+}
+
+input:focus {
+    border: 3px solid rgba(3, 62, 140, 0.25);
+}
+
+.buttonForm {
+    font-family: var(--Montserrat);
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--Blanc);
+    background-color: var(--Bleu-foncé);
+    padding: 14px 0px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.buttonForm:hover {
+    background-color: var(--Jaune);
+    color: var(--Bleu-foncé);
+    transition: ease 0.5s;
+}
+
+.resetPassword {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.resetPassword a {
+    text-decoration: none;
+    font-family: var(--Montserrat);
+    font-size: 12px;
+    font-weight: 400;
+    color: rgba(3, 62, 140, 0.80);
+}
+
+@media screen and (max-width: 1024px) {
+    section {
+        padding: 80px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    section {
+        padding: 40px 20px;
+    }
+
+    .section {
+        padding: 32px 24px;
+    }
+
+    .buttons .login, .buttons .register {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 18px;
+    }
+
+    .buttonForm {
+        font-size: 14px;
+    }
+
+    .resetPassword a {
+        font-size: 14px;
+    }
+}

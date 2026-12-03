@@ -31,7 +31,52 @@
         <div class="headerMidle"> 
             <a href="index.php" class="logo">
                 <img src="assets/img/TraceTonAnnecy_logo_noir_V10.svg" alt="Trace ton Annecy"/>
-            </a> 
+            </a>
+            <div class="burger">
+                <div id="sideNav" class="sideNav">
+                    <button aria-label="Ferme le menu" type="button" id="closeBtn" class="close">
+                        x
+                    </button>
+                    <ul>
+                        <li>
+                            <a href="index.php">
+                                Accueil
+                            </a>
+                        </li>
+                        <li>
+                            <a href="gallery.php">
+                                Les maillots
+                            </a>
+                        </li>
+                        <li>
+                            <a href="add_shirt.php">
+                                Participer
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="socialMedias">
+                        <a href="#">
+                            <img src="assets/img/facebook.svg" alt="Facebook"/>
+                        </a>
+                        <a href="#">
+                            <img src="assets/img/tiktok.svg" alt="TikTok"/>
+                        </a>
+                        <a href="#">
+                            <img src="assets/img/instagram.svg" alt="Instagram"/>
+                        </a>
+                        <a href="#">
+                            <img src="assets/img/linkedIn.svg" alt="LinkedIn"/>
+                        </a>
+                    </div>
+                </div>
+                <button aria-expanded="true" aria-label="Ouvrir le menu" type="button" id="openBtn">
+                    <span class="burgerIcon">
+                        <span class="line"></span>
+                        <span class="line"></span>
+                        <span class="line"></span>
+                    </span>
+                </button>
+            </div>
             <nav>
                 <ul>
                     <li>
